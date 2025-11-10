@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAMMA WEB | Digital Partnership Proposal for ADK Luxury Perfumes</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for aesthetic appeal -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --color-dark: #0f172a; /* Slate 900 */
+            --color-gold: #eab308; /* Amber 500 */
+            --color-light: #f1f5f9; /* Slate 100 */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-dark);
+            color: var(--color-light);
+            scroll-behavior: smooth;
+        }
+        .luxury-card {
+            background: #1e293b; /* Slate 800 */
+            border: 1px solid #334155; /* Slate 700 */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.1);
+        }
+        .btn-gold {
+            background-color: var(--color-gold);
+            color: var(--color-dark);
+            transition: all 0.3s ease;
+            font-weight: 700;
+        }
+        .btn-gold:hover {
+            background-color: #f59e0b; /* Amber 600 */
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(234, 179, 8, 0.4);
+        }
+        /* Custom animation for price update */
+        .price-animation {
+            transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+        }
+        .animate-pop {
+            animation: pop 0.3s ease-in-out;
+        }
+        @keyframes pop {
+            0% { transform: scale(0.9); opacity: 0.5; }
+            50% { transform: scale(1.05); opacity: 1; }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header & Logos -->
+    <header class="py-8 bg-[#1e293b]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <!-- Client Logo Placeholder -->
+                <div class="text-3xl font-extrabold tracking-tight text-gray-300 flex items-center">
+                    <span class="w-10 h-10 bg-white rounded-full flex items-center justify-center mr-3">
+                        <i data-lucide="flask-conical" class="text-slate-800 w-6 h-6"></i>
+                    </span>
+                    ADK LUXURY PERFUMES
+                </div>
+                <!-- NAMMA WEB Logo Placeholder -->
+                <div class="text-lg font-bold text-slate-400 flex items-center">
+                    A Digital Partnership by
+                    <span class="ml-2 px-3 py-1 bg-white text-slate-900 rounded-full font-extrabold text-sm tracking-wider">
+                        NAMMA WEB
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+        <!-- Initial Welcome & Strategy Analysis Advance -->
+        <section id="advance" class="text-center mb-20">
+            <h1 class="text-5xl font-extrabold tracking-tight mb-4 text-white">
+                <span class="text-amber-500">Elevate</span> Your Scent, <span class="text-amber-500">Automate</span> Your Business
+            </h1>
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-10">
+                Dear Arbaz, we're ready to craft a disruptive digital strategy for ADK LUXURY PERFUMES. Our first step is a mandatory, in-depth **Business Strategy Analysis & Report**.
+            </p>
+
+            <div class="luxury-card p-8 md:p-12 max-w-xl mx-auto rounded-xl">
+                <h2 class="text-3xl font-bold text-amber-500 mb-4">MANDATORY ADVANCE PAYMENT</h2>
+                <p class="text-gray-300 mb-6">
+                    This advance secures dedicated time for **Industry Competitor Analysis, Target Audience Profiling, and Strategy Building**, resulting in a comprehensive report to guide our 1-Year partnership.
+                </p>
+
+                <div class="text-4xl font-extrabold mb-8 text-white">
+                    ₹20,000 <span class="text-lg font-medium text-gray-400">+ 18% GST (₹3,600)</span>
+                    <div class="text-5xl text-amber-400 mt-2">TOTAL: ₹23,600</div>
+                </div>
+
+                <div class="space-y-4">
+                    <p class="text-base text-gray-400">
+                        Payment can be made via UPI (GPay, PhonePe, etc.) to the number below.
+                    </p>
+                    <button onclick="copyToClipboard('9241527429')" class="btn-gold px-6 py-3 rounded-lg w-full text-lg flex items-center justify-center">
+                        <i data-lucide="copy" class="w-5 h-5 mr-3"></i>
+                        PAY ADVANCE TO: 9241527429
+                    </button>
+                    <!-- Simulated QR Code Placeholder -->
+                    <div class="bg-white p-4 rounded-lg inline-block">
+                        <i data-lucide="qr-code" class="w-20 h-20 text-slate-800"></i>
+                    </div>
+                </div>
+                <p class="text-xs text-red-400 mt-4">
+                    **AMOUNT PAID IS STRICTLY NON-REFUNDABLE.** This covers our immediate resource allocation and analysis time.
+                </p>
+            </div>
+        </section>
+        
+        <hr class="border-gray-700 my-16">
+        
+        <!-- Interactive Plan Selection & Dynamic Pricing -->
+        <section id="plans" class="mb-20">
+            <h2 class="text-4xl font-extrabold text-center text-white mb-12">Choose Your Digital Trajectory</h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Plan Card: BASIC -->
+                <div class="luxury-card p-6 rounded-xl flex flex-col transition duration-300 hover:scale-[1.02] hover:border-amber-500/50">
+                    <h3 class="text-3xl font-bold text-amber-500 mb-2">Basic Plan</h3>
+                    <p class="text-gray-400 mb-6">Essential foundation for online presence and stability.</p>
+                    
+                    <div class="text-5xl font-extrabold mb-2">
+                        ₹35,000 <span class="text-lg font-medium text-gray-400">/mo</span>
+                    </div>
+                    <p class="text-sm text-gray-500 mb-6">(1-Year Commitment Required)</p>
+
+                    <ul class="text-gray-300 space-y-3 flex-grow mb-8">
+                        <li class="flex items-start">
+                            <i data-lucide="check" class="w-5 h-5 text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-sm">Social Media Content Creation (8 Posts/Mo)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check" class="w-5 h-5 text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-sm">GMB Optimization & Local SEO Foundation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check" class="w-5 h-5 text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-sm">Basic Organic SEO Optimization (5 Keywords)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check" class="w-5 h-5 text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-sm">Monthly Performance Report</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check" class="w-5 h-5 text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-sm">1 Year Free Website Maintenance (on existing site)</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-gold px-6 py-3 rounded-lg text-center mt-auto">SELECT BASIC</a>
+                </div>
+
+                <!-- Plan Card: ADVANCED PRO (Interactive) -->
+                <div class="luxury-card p-6 rounded-xl flex flex-col transition duration-300 lg:col-span-2 relative border-4 border-amber-500/80">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-amber-500 text-slate-900 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                        Most Recommended
+                    </div>
+                    <h3 class="text-3xl font-bold text-amber-400 mb-2">Advanced Pro Plan</h3>
+                    <p class="text-gray-400 mb-6">Full-spectrum digitalization, exponential growth, and brand supremacy.</p>
+
+                    <div class="text-center mb-8">
+                        <div class="text-6xl font-extrabold text-white mb-1 price-animation" id="monthly-price">
+                            ₹60,000 <span class="text-xl font-medium text-gray-400">/mo</span>
+                        </div>
+                        <div class="text-xs text-gray-500">(Base Monthly Retainer)</div>
+                    </div>
+
+                    <!-- Interactive Form for Advanced Plan Services -->
+                    <form id="advanced-plan-form" class="space-y-4">
+                        <h4 class="text-lg font-semibold text-gray-200 border-b border-gray-700 pb-2 mb-4">Add-On Services (1-Year MOU)</h4>
+
+                        <label class="flex items-start justify-between p-3 rounded-lg bg-slate-700/50 hover:bg-slate-700 cursor-pointer transition duration-200">
+                            <div class="flex flex-col">
+                                <span class="text-base text-white">Full E-commerce Website Development</span>
+                                <span class="text-xs text-amber-400">One-Time Project Fee</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-sm font-semibold mr-3">₹1,50,000</span>
+                                <input type="checkbox" name="service" data-price="150000" class="h-5 w-5 text-amber-500 border-gray-300 rounded focus:ring-amber-500">
+                            </div>
+                        </label>
+
+                        <label class="flex items-start justify-between p-3 rounded-lg bg-slate-700/50 hover:bg-slate-700 cursor-pointer transition duration-200">
+                            <div class="flex flex-col">
+                                <span class="text-base text-white">Advanced Organic SEO & Content Strategy</span>
+                                <span class="text-xs text-gray-400">30+ Target Keywords, Dedicated Content Writer</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-sm font-semibold mr-3">₹25,000 /mo</span>
+                                <input type="checkbox" name="service" data-monthly-price="25000" class="h-5 w-5 text-amber-500 border-gray-300 rounded focus:ring-amber-500">
+                            </div>
+                        </label>
+                        
+                        <label class="flex items-start justify-between p-3 rounded-lg bg-slate-700/50 hover:bg-slate-700 cursor-pointer transition duration-200">
+                            <div class="flex flex-col">
+                                <span class="text-base text-white">Paid Media Management (PPC/Ads)</span>
+                                <span class="text-xs text-gray-400">Includes Facebook/Instagram, Google Ads. Management fee only.</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-sm font-semibold mr-3">₹15,000 /mo</span>
+                                <input type="checkbox" name="service" data-monthly-price="15000" class="h-5 w-5 text-amber-500 border-gray-300 rounded focus:ring-amber-500">
+                            </div>
+                        </label>
+
+                        <label class="flex items-start justify-between p-3 rounded-lg bg-slate-700/50 hover:bg-slate-700 cursor-pointer transition duration-200">
+                            <div class="flex flex-col">
+                                <span class="text-base text-white">Luxury Model Shoots & AI Ad Creation</span>
+                                <span class="text-xs text-gray-400">4 High-Quality Perfume Photo/Video Assets + AI Variants Monthly</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-sm font-semibold mr-3">₹40,000 /mo</span>
+                                <input type="checkbox" name="service" data-monthly-price="40000" class="h-5 w-5 text-amber-500 border-gray-300 rounded focus:ring-amber-500">
+                            </div>
+                        </label>
+                        
+                        <label class="flex items-start justify-between p-3 rounded-lg bg-slate-700/50 hover:bg-slate-700 cursor-pointer transition duration-200">
+                            <div class="flex flex-col">
+                                <span class="text-base text-white">Influencer Collaborations & Event Management</span>
+                                <span class="text-xs text-gray-400">Strategy, Outreach, and Management (Budget Separate)</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-sm font-semibold mr-3">₹10,000 /mo</span>
+                                <input type="checkbox" name="service" data-monthly-price="10000" class="h-5 w-5 text-amber-500 border-gray-300 rounded focus:ring-amber-500">
+                            </div>
+                        </label>
+                    </form>
+
+                    <!-- Total Dynamic Price Display -->
+                    <div class="mt-8 pt-4 border-t border-gray-700">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-xl font-semibold text-gray-300">Total Monthly Investment:</span>
+                            <span class="text-3xl font-extrabold text-amber-400 price-animation" id="total-monthly-price">
+                                ₹60,000
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xs text-gray-500">One-time Website Dev Fee:</span>
+                            <span class="text-lg font-semibold text-white price-animation" id="one-time-fee">
+                                ₹0
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn-gold px-6 py-3 rounded-lg text-center mt-auto">PROCEED TO MOU SIGNING</a>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- NEW SECTION: Our Credentials -->
+        <hr class="border-gray-700 my-16">
+
+        <section id="credentials" class="mb-20">
+            <h2 class="text-4xl font-extrabold text-center text-white mb-12">An Award-Winning, Recognized Partner</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Credential 1: Startup India -->
+                <div class="luxury-card p-6 rounded-xl text-center transition duration-300 hover:scale-105 hover:border-amber-500/50">
+                    <div class="inline-flex items-center justify-center p-3 bg-amber-500/10 rounded-full mb-4">
+                        <i data-lucide="rocket" class="w-8 h-8 text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Startup India Recognized</h3>
+                    <p class="text-sm text-gray-400">Officially recognized by the Government of India for our innovative digital solutions and contribution to the startup ecosystem.</p>
+                </div>
+                
+                <!-- Credential 2: FKCCI Award -->
+                <div class="luxury-card p-6 rounded-xl text-center transition duration-300 hover:scale-105 hover:border-amber-500/50">
+                    <div class="inline-flex items-center justify-center p-3 bg-amber-500/10 rounded-full mb-4">
+                        <i data-lucide="award" class="w-8 h-8 text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">FKCCI Manthan Award Winner</h3>
+                    <p class="text-sm text-gray-400">Honored with the prestigious Manthan Business Award, recognizing our excellence, innovation, and strategic success in the industry.</p>
+                </div>
+
+                <!-- Credential 3: Namma Matrimony -->
+                <div class="luxury-card p-6 rounded-xl text-center transition duration-300 hover:scale-105 hover:border-amber-500/50">
+                    <div class="inline-flex items-center justify-center p-3 bg-amber-500/10 rounded-full mb-4">
+                        <i data-lucide="code-2" class="w-8 h-8 text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Developers of Namma Matrimony</h3>
+                    <p class="text-sm text-gray-400">We are the expert engineering team behind the successful and trusted 'Namma Matrimony' platform, bringing proven experience to your project.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <hr class="border-gray-700 my-16">
+
+        <section id="testimonials" class="mb-20">
+            <h2 class="text-4xl font-extrabold text-center text-white mb-12">Trusted Partners, Proven Results</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Testimonial 1: Srisailam Cafe -->
+                <div class="luxury-card p-6 rounded-xl border-t-4 border-amber-500/80">
+                    <i data-lucide="quote" class="w-8 h-8 text-amber-500 mb-4"></i>
+                    <p class="text-gray-300 italic mb-4">
+                        "NAMMA WEB completely automated our operations and brought in a steady stream of online customers. Their 24/7 support is genuine. They are true professionals who deliver exactly what they promise."
+                    </p>
+                    <p class="font-bold text-lg text-white">Manju Sir</p>
+                    <p class="text-sm text-gray-400">Owner, Srisailam Cafe Jack</p>
+                </div>
+
+                <!-- Testimonial 2: Aviras Cafe -->
+                <div class="luxury-card p-6 rounded-xl border-t-4 border-amber-500/80">
+                    <i data-lucide="quote" class="w-8 h-8 text-amber-500 mb-4"></i>
+                    <p class="text-gray-300 italic mb-4">
+                        "The level of strategic insight and digital execution from NAMMA WEB is unmatched. They don't just run ads; they build a scalable digital asset. Our ROI has significantly improved since we partnered with them."
+                    </p>
+                    <p class="font-bold text-lg text-white">Rakshith</p>
+                    <p class="text-sm text-gray-400">Owner, Aviras Cafe</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Terms & Conditions / Legal Safety -->
+        <hr class="border-gray-700 my-16">
+
+        <section id="terms" class="mb-20">
+            <h2 class="text-4xl font-extrabold text-center text-white mb-12">MOU & Strict Terms of Partnership</h2>
+            <div class="luxury-card p-8 rounded-xl space-y-4 text-gray-400">
+                <p class="text-xl font-bold text-amber-400">Strict Liability and Deliverables</p>
+                <ul class="list-disc pl-5 space-y-2 text-sm">
+                    <li>**Non-Refundable Advance:** The initial **₹23,600 (including GST)** for the Business Strategy Analysis Report is an unrecoverable fee covering immediate resource allocation and is **strictly non-refundable**.</li>
+                    <li>**Professional Guarantee:** NAMMA WEB guarantees the application of highly professional and expert digital marketing services. However, due to the inherent volatility of third-party platforms (Google, Meta, etc.) and market dynamics, **NAMMA WEB shall not be held liable for specific sales figures, sudden platform policy changes, or organic ranking drops caused by external factors**.</li>
+                    <li>**MOU Period:** All selected monthly services require a **mandatory 1-Year Minimum Commitment (MOU)** to ensure stable strategy implementation and measurable results. Early termination may incur penalty fees equivalent to three months of the agreed-upon monthly retainer.</li>
+                    <li>**Fixed Retainer Scope:** The quoted monthly retainer covers all specified activities. Any **extra amenities, custom requests (e.g., additional photo shoots, rush content, new platform management, or campaign scaling beyond the defined scope)** will be billed separately at an agreed-upon hourly or project rate.</li>
+                    <li>**Ad Spend:** All prices quoted are for **management fees only**. The advertising budget (Ad Spend) for paid campaigns (PPC, Social Media Ads) is to be paid directly by the client (ADK LUXURY PERFUMES) to the respective platform (Google/Meta/etc.). NAMMA WEB manages this spend efficiently but does not fund it.</li>
+                    <li>**Website Ownership & Maintenance:** The client retains full ownership of the developed website and all digital assets. The **1 Year Free Website Maintenance** is contingent upon the continuous monthly payment of the selected Digital Marketing Plan retainer.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact & Next Steps -->
+        <hr class="border-gray-700 my-16">
+
+        <section id="contact" class="text-center">
+            <h2 class="text-4xl font-extrabold text-white mb-6">Your Next Steps with NAMMA WEB</h2>
+            <p class="text-xl text-gray-400 max-w-4xl mx-auto mb-10">
+                To move forward, please complete the **Advance Payment** and share the screenshot with us. Our team is standing by 24/7 to kickstart your strategy building and digital transformation.
+            </p>
+
+            <div class="luxury-card p-8 rounded-xl max-w-2xl mx-auto space-y-6">
+                <p class="text-2xl font-bold text-amber-500">Contact & Support Channels</p>
+                <div class="flex flex-wrap justify-center gap-6 text-white font-medium">
+                    <div class="flex items-center">
+                        <i data-lucide="mail" class="w-5 h-5 text-amber-400 mr-2"></i>
+                        <span class="text-sm">ASSIST.NAMMAWEB@GMAIL.COM</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-lucide="mail" class="w-5 h-5 text-amber-400 mr-2"></i>
+                        <span class="text-sm">INFO@NAMMAWEB.COM</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-lucide="mail" class="w-5 h-5 text-amber-400 mr-2"></i>
+                        <span class="text-sm">YUKTHA@NAMMAWEB.COM</span>
+                    </div>
+                </div>
+
+                <div class="pt-4 border-t border-gray-700">
+                    <p class="text-lg font-bold text-gray-300 mb-2">WHATSAPP / PAYMENT CONFIRMATION:</p>
+                    <a href="https://wa.me/919241527429" target="_blank" class="btn-gold px-8 py-3 rounded-full text-xl flex items-center justify-center mx-auto max-w-xs">
+                        <i data-lucide="message-circle-code" class="w-6 h-6 mr-3"></i>
+                        +91 9241527429
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="py-6 mt-10 bg-[#1e293b] text-center text-gray-500 text-sm">
+        &copy; 2025 NAMMA WEB. All Rights Reserved. Digital Automation Partners.
+    </footer>
+
+    <!-- JavaScript for Dynamic Pricing and Utility -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Constants
+        const ADVANCED_BASE_MONTHLY_PRICE = 60000;
+
+        // Elements
+        const form = document.getElementById('advanced-plan-form');
+        const monthlyPriceEl = document.getElementById('monthly-price');
+        const totalMonthlyPriceEl = document.getElementById('total-monthly-price');
+        const oneTimeFeeEl = document.getElementById('one-time-fee');
+
+        /**
+         * Calculates and updates the total dynamic price based on selected services.
+         */
+        function updatePricing() {
+            let totalMonthly = ADVANCED_BASE_MONTHLY_PRICE;
+            let oneTimeFee = 0;
+            const selectedServices = form.querySelectorAll('input[name="service"]:checked');
+
+            selectedServices.forEach(checkbox => {
+                const monthlyPrice = parseInt(checkbox.dataset.monthlyPrice || 0);
+                const oneTime = parseInt(checkbox.dataset.price || 0);
+
+                totalMonthly += monthlyPrice;
+                oneTimeFee += oneTime;
+            });
+
+            // Update UI with animation
+            totalMonthlyPriceEl.classList.remove('animate-pop');
+            void totalMonthlyPriceEl.offsetWidth; // Trigger reflow
+            totalMonthlyPriceEl.classList.add('animate-pop');
+
+            totalMonthlyPriceEl.textContent = `₹${totalMonthly.toLocaleString('en-IN')}`;
+            oneTimeFeeEl.textContent = `₹${oneTimeFee.toLocaleString('en-IN')}`;
+            monthlyPriceEl.innerHTML = `₹${totalMonthly.toLocaleString('en-IN')} <span class="text-xl font-medium text-gray-400">/mo</span>`;
+        }
+
+        // Event Listeners
+        form.addEventListener('change', updatePricing);
+
+        // Utility function for copying to clipboard
+        function copyToClipboard(text) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+
+            const originalText = document.querySelector('button[onclick="copyToClipboard(\'9241527429\')"]').innerHTML;
+            document.querySelector('button[onclick="copyToPCA(\'9241527429\')"]').innerHTML = '<i data-lucide="check" class="w-5 h-5 mr-3"></i> COPIED! 9241527429';
+            lucide.createIcons();
+            setTimeout(() => {
+                document.querySelector('button[onclick="copyToClipboard(\'9241527429\')"]').innerHTML = originalText;
+                lucide.createIcons();
+            }, 2000);
+        }
+
+        // Initial Price Load
+        window.onload = updatePricing;
+
+    </script>
+</body>
+</html>
